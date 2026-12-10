@@ -422,6 +422,11 @@ ninja.data = [{
           description: "Product design experience through my internship with the ESAB R&amp;D department",
           section: "Projects",handler: () => {
               window.location.href = "/projects/esab-projects/";
+            },},{id: "projects-formula-sae-projects",
+          title: 'Formula SAE Projects',
+          description: "Some of my projects through CU Formula SAE",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fsae-projects/";
             },},{id: "projects-stable-stove",
           title: 'Stable Stove',
           description: "A new type of portable camping stove that reduces fire hazards while in mountainous terrain",
